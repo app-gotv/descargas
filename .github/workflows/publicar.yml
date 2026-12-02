@@ -6,6 +6,8 @@ on:
   push:
     branches: [main]
     paths: [gotv.json]
+  # A mano (Actions > Run workflow): cuando la fusión no dispara el push
+  workflow_dispatch:
 
 permissions:
   contents: write
